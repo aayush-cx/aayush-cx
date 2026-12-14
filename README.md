@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[Personal profile](https://github.com/gamedevCloudy) · [Website](https://aayushdev.xyz)
+
 ![](./profile-3d-contrib/profile-green-animate.svg)
 
 <!--
